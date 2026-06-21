@@ -79,7 +79,6 @@ python predict_wc2026.py
 
 # re-build ratings and check accuracy
 python backtest.py
-```
 
 To keep the forecast current, add new scores to the `RESULTS` dictionary in
 `predict_wc2026.py` as matches finish, then re-run. The probabilities sharpen
